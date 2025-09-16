@@ -1,4 +1,6 @@
-# DURC Is CRUD
+# ![Alpha](https://img.shields.io/badge/Status-Alpha-red) DURC Is CRUD
+
+Note: This project is not in active use. Repository kept for reference. 
 
 DURC (Database to CRUD) is a Python package that simplifies the process of generating CRUD (Create, Read, Update, Delete) operations from database schemas. It automatically extracts relational models from your database and generates the necessary code artifacts.
 
